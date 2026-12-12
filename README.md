@@ -1,6 +1,6 @@
 # Windows IT Administration Scripts
 
-Eight Windows batch utilities for everyday IT administration (diagnostics, network checks, log review and reporting), each **reviewed line by line, executed on a Windows 11 host, and documented with redacted screenshots and findings**.
+Eight Windows batch utilities for everyday IT administration (diagnostics, network checks, log review and reporting), each **reviewed line by line, executed on a Windows 11 host, and documented with screenshots and findings**.
 
 > **Full write-up:** [`docs/Windows_Admin_Scripts_Report.pdf`](docs/Windows_Admin_Scripts_Report.pdf) (13 pages: method, evidence, 15 findings, lessons learned)
 
