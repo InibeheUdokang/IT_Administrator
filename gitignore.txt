@@ -1,0 +1,31 @@
+# Generated reports and logs (contain hostname, username, IPs, MACs)
+*.log
+*.csv
+*Performance_*.txt
+*NetworkDevices_*.txt
+*ServerHealth_*.log
+*_Report_*.txt
+ITAutomation/
+Reports/
+Logs/
+
+# Raw system information dumps
+systeminfo*.txt
+
+# Unredacted screenshots (keep only redacted ones in docs/screenshots/)
+originals/
+raw/
+*_unredacted.*
+
+# Temporary and editor files
+*.tmp
+*.bak
+*.swp
+*~
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
